@@ -5,10 +5,11 @@ class NumericStringToInt{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a number");
-        int i =0;
+        String input = sc.next();
 
         try {
-            i = Integer.parseInt(sc.next());
+            //String value parsed to int
+            int i = Integer.parseInt(input);
             System.out.format("Number %d was converted to int data type", i);
         }catch (NumberFormatException e){
             System.out.println("Invalid Input");
